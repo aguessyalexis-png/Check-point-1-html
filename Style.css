@@ -1,0 +1,146 @@
+/* Section navigation */
+.nav {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: space-around; /* Espace les éléments uniformément */
+    align-items: center; /* Centre verticalement les éléments */
+    width: 40%; 
+    background-color: #b2f5e7 ; 
+    padding: 5px; 
+    border-radius: 5px; 
+}
+
+.nav a {
+    text-decoration: none; /* Supprime le soulignement des liens */
+    color: blue; 
+    padding: 5px; /* Ajoute du rembourrage autour du texte pour un meilleur aspect */
+}
+
+.nav a:hover {
+    background-color: #d0d0d0; /* Change la couleur de fond au survol */
+}
+
+/* Section Accueil */
+.section1 h1 {
+    text-align: center;
+    color:green;
+}
+
+h2 {
+    color:blue;
+}
+
+.box1 ul {
+    text-align: justify;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.section2 p{
+    text-align: justify;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+/* Section tableau */
+table {
+    width: 80%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre douce */
+}
+
+th, td {
+    padding: 10px 13px;
+    text-align: left;
+    border-bottom: 1px solid white;
+}
+
+th {
+    background-color: #009879; /* Couleur de l'en-tête */
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Effet zébré sur les lignes */
+tbody tr:nth-child(even) {
+    background-color: whitesmoke;
+}
+
+/* Surlignage au survol de la souris */
+tbody tr:hover {
+    background-color: #e2e2e2;
+    cursor: pointer;
+}
+
+/* Formulaire*/
+.Affichage1 h2 {
+    margin-bottom: 0px;
+}
+
+form {
+    display: flex;
+    flex-direction: column; 
+}
+
+label {
+    margin-bottom: 2px; 
+}
+
+input, textarea {
+    margin-bottom: 2px; 
+    width: 30%; 
+}
+
+h4 {
+    display: inline-block;
+    border: 1px ; 
+    padding: 2px; 
+}
+
+button {
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    background-color: rgb(37, 37, 170);
+    color: white; 
+    border: none; /* Supprime la bordure par défaut */
+    border-radius: 5px; /* Arrondit les coins du bouton */
+    transition: background-color 0.3s ease; /* Transition douce pour le changement de couleur */
+    margin-top: 0px;
+}
+
+button:hover {
+    background-color: #009879; /* Change la couleur de fond au survol */
+}
+
+/* Section contacts */
+.contact p{
+    margin-top: 1px;
+    margin-bottom: 0px;
+    font-family:sans-serif;
+    font-size: large;
+}
+
+.contact h4{
+    font-style: italic;
+    color: red;
+    font-size: large;
+    margin-bottom: 0px;
+}
+/* Fond de page */
+section {
+ padding: 40px 20px; /* Espace à l'intérieur de la box */
+}
+
+.box1, .Affichage1 {
+     background-color: #499686;
+    color: #ffffff; /* Texte blanc pour contraster */
+} 
+
+.section2, .contact {
+     background-color: #ecf0f1;
+    color: #2c3e50; /* Texte foncé pour contraster */
+}
